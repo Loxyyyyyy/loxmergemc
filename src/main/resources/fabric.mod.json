@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "loxmergemc",
+	"version": "${version}",
+	"name": "Lox's Merge MC Helper",
+	"description": "Live Merge MC prices, craft profits, sales tracking and island viewer alerts.",
+	"authors": [
+		"_loxyyyy"
+	],
+	"contact": {
+		"homepage": "https://mergemc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/loxmergemc/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.lox.LoxMergeMC"
+		],
+		"client": [
+			"com.lox.client.LoxMergeMCClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
